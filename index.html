@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil Pelajar Saya</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .profile-card {
+            background: #fff;
+            width: 100%;
+            max-width: 500px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .header-banner {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            height: 110px;
+        }
+
+        .profile-content {
+            padding: 0 30px 30px 30px;
+        }
+
+        .avatar-container {
+            text-align: center;
+        }
+
+        .avatar {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            margin-top: -55px;
+            background: #eee;
+            object-fit: cover;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            color: #2d3436;
+            margin: 10px 0 5px;
+        }
+
+        .status {
+            font-size: 0.9rem;
+            color: #00b894;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            text-align: left;
+            font-size: 1.1rem;
+            border-bottom: 2px solid #eef2f7;
+            padding-bottom: 8px;
+            margin: 25px 0 15px;
+            color: #2d3436;
+        }
+
+        .timeline {
+            text-align: left;
+        }
+
+        .timeline-item {
+            border-left: 3px solid #4facfe;
+            padding-left: 20px;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            left: -8px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            background: #4facfe;
+            border-radius: 50%;
+        }
+
+        .school-name {
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .school-year {
+            font-size: 0.8rem;
+            color: #636e72;
+            margin-bottom: 4px;
+        }
+
+        /* Styling baru untuk Hobi & Cita-cita */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            text-align: left;
+        }
+
+        .info-box {
+            background: #f8fbff;
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid #e1efff;
+        }
+
+        .info-box h3 {
+            font-size: 0.9rem;
+            color: #4facfe;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .info-box p {
+            font-size: 0.85rem;
+            color: #4a4a4a;
+            line-height: 1.4;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin-top: 15px;
+        }
+
+        .badge {
+            background: #eef2f7;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            color: #4a4a4a;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="header-banner"></div>
+        
+        <div class="profile-content">
+            <div class="avatar-container">
+                <img src="foto.img.jpeg" alt="Foto Pelajar" class="avatar">
+            </div>
+            
+            <div class="text-center">
+                <h1> Riffat Jazmi Raziq </h1>
+                <p class="status">Pelajar Aktif [cite: 27, 28]</p>
+                <p style="font-size: 0.9rem; color: #636e72; margin-bottom: 20px;">
+                    Seorang pelajar yang bersemangat untuk belajar hal-hal baru dan mengembangkan potensi diri. [cite: 21]
+                </p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-box">
+                    <h3>Cita-cita </h3>
+                    <p>Menjadi seorang pengusaha yang handal.</p>
+                </div>
+                <div class="info-box">
+                    <h3>Hobi </h3>
+                    <p>Membaca buku, bermain musik, dan Bermain game.</p>
+                </div>
+            </div>
+
+            <h2 class="section-title">Riwayat Sekolah </h2>
+            <div class="timeline">
+                <div class="profile-content"></div>
+                <div class="timeline-item">
+                    <p class="school-year">2025 - Sekarang</p>
+                    <p class="school-name">SMA  [AL-badar]</p>
+                    <p style="font-size: 0.85rem; color: #636e72;">Sedang menempuh pendidikan (Jurusan IPA/IPS)</p>
+                </div>
+                <div class="timeline-item">
+                    <p class="school-year">2020 - 2023</p>
+                    <p class="school-name">SMP  [AL-badar] </p>
+                    <p style="font-size: 0.85rem; color: #636e72;">Lulus dengan predikat baik</p>
+                </div>
+            </div>
+            <h2 class="section-title">Prestasi & Organisasi</h2>
+            <div class="timeline">
+             <div class="timeline-item">
+                 <p class="school-year">2026</p>
+                 <p class="school-name">Juara [Siswa terajin]</p>
+                 <p style="font-size: 0.85rem; color: #636e72;">Tingkat Sekolah</p>
+            </div>
+            <div class="timeline-item">
+                  <p class="school-year">2022 - Sekarang</p>
+                 <p class="school-name">Pengurus OSIS / Ekstrakurikuler</p>
+                 <p style="font-size: 0.85rem; color: #636e72;">Aktif dalam bidang [keamanan]</p>
+            </div>
+</div>
+
+            <h2 class="section-title">Minat & Keahlian</h2>
+            <div class="skills-container">
+                <span class="badge">Informatika</span>
+                <span class="badge">Matematika</span>
+                <span class="badge">Bahasa Inggris</span>
+                <span class="badge">Problem Solving</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
